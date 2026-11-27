@@ -1,5 +1,5 @@
 # Black-and-white-colorization
-This project uses OpenCV and a pre-trained deep learning model to colorize black and white images. It processes grayscale images through a CNN that predicts color information in the Lab color space, generating realistic and visually appealing colorized outputs. The system is efficient for image restoration and enhancement tasks.
+This project utilizes OpenCV and a pre-trained deep learning model to convert black-and-white images into colored images. It employs a Convolutional Neural Network (CNN) to process grayscale images and predict color information within the Lab color space, producing realistic and visually appealing colorized results. The system provides an efficient approach to image restoration and enhancement tasks..
 
 
 Credits: 
